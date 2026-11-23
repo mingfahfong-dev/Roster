@@ -1,11 +1,12 @@
 # PMLB Roster Dashboard — changelog
 
-**Current version: v2** · Live: https://mingfahfong-dev.github.io/Roster/
+**Current version: v4** · Live: https://mingfahfong-dev.github.io/Roster/
 
 Each release replaces `index.html`. To see or download any earlier version, open
 [the file's history](https://github.com/mingfahfong-dev/Roster/commits/main/index.html).
 
 ## Versions
+- v4 — 2026-11-23 — roster update (12 changes): Brian annual leave Dec 2026 + Mar–Apr 2027, Sean 10 Nov ALR to AL; Ming OT 3–5 Oct and Janelle Saturday Training kept
 - v2 — 2026-11-17 — version tag added for the Tool Versions page (no change to how the tool works)
 
 ## Earlier commits (before version tracking)
