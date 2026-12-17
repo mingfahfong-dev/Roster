@@ -1,11 +1,12 @@
 # PMLB Roster Dashboard — changelog
 
-**Current version: v5** · Live: https://mingfahfong-dev.github.io/Roster/
+**Current version: v6** · Live: https://mingfahfong-dev.github.io/Roster/
 
 Each release replaces `index.html`. To see or download any earlier version, open
 [the file's history](https://github.com/mingfahfong-dev/Roster/commits/main/index.html).
 
 ## Versions
+- v6 — 2026-12-17 — roster update (257 changes): Sean blank from 13 Jan 2027, Ming D 15–17 Jan 2027, Dec 2026 sick leave, Bima/Dan/Janelle 2027 changes, Brian 11–15 Oct 2027 AL to D/F; overrides kept
 - v5 — 2026-11-23 — roster update (29 changes): Blake blank 30 Nov–31 Dec 2026, Ming D 30 Nov + 1 Dec and ALR to AL 11–13 Dec, Dan D 10 Dec, Brian F 3 Dec; overrides kept
 - v4 — 2026-11-23 — roster update (12 changes): Brian annual leave Dec 2026 + Mar–Apr 2027, Sean 10 Nov ALR to AL; Ming OT 3–5 Oct and Janelle Saturday Training kept
 - v2 — 2026-11-17 — version tag added for the Tool Versions page (no change to how the tool works)
